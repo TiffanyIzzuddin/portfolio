@@ -27,7 +27,7 @@ export const metadata: Metadata = {
         alt: "Tiffany Azhar Izzuddin - Machine Learning & 3D Design Portfolio",
       },
     ],
-    locale: "en_US",
+    locale: "id_ID",
     type: "website",
   },
 
