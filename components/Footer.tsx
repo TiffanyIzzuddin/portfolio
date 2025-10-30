@@ -45,7 +45,7 @@ export default function Footer() {
           </a>
 
           <a
-            href="https://github.com/tiffany-azhar-izzuddin"
+            href="https://github.com/TiffanyIzzuddin"
             target="_blank"
             rel="noreferrer"
             aria-label="GitHub"
@@ -73,7 +73,7 @@ export default function Footer() {
           >
             <Image src="/tools/ResearchGate.svg" alt="ResearchGate" width={20} height={20} />
           </a>
-          <a href="https://tiffany-azhar-izzuddin.vercel.app" target="_blank" rel="noreferrer" className="p-3 bg-gray-100 rounded-full hover:bg-green-100 transition"><Globe /></a>
+          <a href="https://tiffany-azhar-izzuddin-portfolio.vercel.app" target="_blank" rel="noreferrer" className="p-3 bg-gray-100 rounded-full hover:bg-green-100 transition"><Globe /></a>
 
         </div>
       </div>

@@ -62,7 +62,7 @@ export default function HomePage() {
             <a href="https://www.researchgate.net/profile/Tiffany-Izzuddin?ev=hdr_xprf" target="_blank" rel="noreferrer" className="p-3 bg-gray-100 rounded-full hover:bg-indigo-100 transition">
               <Image src="/tools/ResearchGate.svg" alt="ResearchGate" width={25} height={25} />
             </a>
-            <a href="https://tiffany-azhar-izzuddin.vercel.app" target="_blank" rel="noreferrer" className="p-3 bg-gray-100 rounded-full hover:bg-green-100 transition"><Globe /></a>
+            <a href="https://tiffany-azhar-izzuddin-portfolio.vercel.app" target="_blank" rel="noreferrer" className="p-3 bg-gray-100 rounded-full hover:bg-green-100 transition"><Globe /></a>
           </div>
         </div>
         <div className="flex-1 flex justify-center">
@@ -82,7 +82,7 @@ export default function HomePage() {
               <Image src="/card/mobile.png" alt="Mobile Developer" fill className="object-cover" />
             </div>
             <h3 className="text-xl font-semibold mb-2">Mobile Developer</h3>
-            <p className="text-gray-600 text-sm mb-4">Spearheaded the end-to-end development of an Android application, from wireframe design and page linking to API design and final .apk production. The application is integrated with a custom AI backend built on the Django framework.</p>
+            <p className="text-gray-600 text-sm mb-4">Bertanggung jawab dalam pengembangan aplikasi Android dari design wireframe, linked page, hingga API Design dan produksi file .apk. Aplikasi terintegrasi dengan backend AI model di framework Django.</p>
             <div className="flex gap-3">
               <div className="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center">
                 <Image src="/tools/flutter.svg" alt="Flutter" width={34} height={34} />
@@ -96,7 +96,7 @@ export default function HomePage() {
               <Image src="/card/iot.png" alt="IoT Developer" fill className="object-cover" />
             </div>
             <h3 className="text-xl font-semibold mb-2">IoT Developer</h3>
-            <p className="text-gray-600 text-sm mb-4">Engineered a Smart Farming system for automated irrigation and nutrient monitoring via a mobile application. The system utilizes NPK and humidity sensors, along with valve actuators, communicating via the MQTT protocol on an ESP32 microcontroller (programmed with Arduino IDE).</p>
+            <p className="text-gray-600 text-sm mb-4">Membangun sistem Smart Farming untuk otomasi penyiraman dan monitoring nutrisi via mobile app. Sistem menggunakan sensor NPK, humidity, dan valve actuator dengan protokol MQTT pada ESP32 (Arduino IDE).</p>
             <div className="flex gap-3">
               <div className="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center">
                 <Image src="/tools/arduino.svg" alt="Arduino" width={34} height={34} />
@@ -113,7 +113,7 @@ export default function HomePage() {
               <Image src="/card/ai.png" alt="AI Engineer" fill className="object-cover" />
             </div>
             <h3 className="text-xl font-semibold mb-2">AI Engineer</h3>
-            <p className="text-gray-600 text-sm mb-4">Developed and deployed an image classification model for eye diseases (Normal, Cataract, Glaucoma, Diabetic Retinopathy). This lightweight model, achieving over 80% accuracy, was containerized as a .h5 file, integrated into a Django backend, and published to a server for mobile app consumption.</p>
+            <p className="text-gray-600 text-sm mb-4">Membuat model image classification untuk penyakit mata (Normal, Cataract, Glaucoma, Diabetic Retinopathy). Model lightweight dengan akurasi {">"}80% ini saya deploy sebagai .h5 file di Django dan dipublish ke server untuk diakses via mobile.</p>
             <div className="flex gap-3">
               <div className="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center">
                 <Image src="/tools/python.svg" alt="Python" width={34} height={34} />
@@ -130,7 +130,7 @@ export default function HomePage() {
               <Image src="/card/3D-design.png" alt="3D Designer" fill className="object-cover" />
             </div>
             <h3 className="text-xl font-semibold mb-2">3D Designer</h3>
-            <p className="text-gray-600 text-sm mb-4">Designed 3D models for a medical device using FreeCAD. The process involved discussing functional requirements (distance, space, width) with the client, conducting multiple design iterations, and delivering the final design for prototyping.</p>
+            <p className="text-gray-600 text-sm mb-4">Merancang 3D design untuk mesin medis menggunakan FreeCAD. Proses meliputi diskusi functional requirement (jarak, space, lebar) dengan klien, revisi berulang, hingga final design dan prototyping.</p>
             <div className="flex gap-3">
               <div className="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center">
                 <Image src="/tools/freecad.svg" alt="Freecad" width ={34} height={34} />
@@ -144,7 +144,7 @@ export default function HomePage() {
               <Image src="/card/2D-design.png" alt="2D Designer" fill className="object-cover" />
             </div>
             <h3 className="text-xl font-semibold mb-2">2D Designer</h3>
-            <p className="text-gray-600 text-sm mb-4">Created visual designs including stickers, posters, banners, and logos. Managed the full design process from requirement gathering and establishing color palettes to conceptualizing designs and iterating based on client feedback until final approval.</p>
+            <p className="text-gray-600 text-sm mb-4">Membuat desain visual seperti sticker, poster, banner, dan logo. Prosesnya meliputi penulisan requirement, pembuatan color palette dan design concept, serta diskusi dan revisi dengan klien hingga final.</p>
             <div className="flex gap-3">
               <div className="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center">
                 <Image src="/tools/Corel.svg" alt="Corel" width={34} height={34} />
@@ -161,7 +161,7 @@ export default function HomePage() {
               <Image src="/card/video-editor.png" alt="Video Editor" fill className="object-cover" />
             </div>
             <h3 className="text-xl font-semibold mb-2">Video Editor</h3>
-            <p className="text-gray-600 text-sm mb-4">Proficient in producing documentary-style videos using DaVinci Resolve (transitioned from CapCut). Focus on achieving smooth transitions, precise cuts, complementary music, and intentional scene selection. Proven ability to deliver high-quality work under pressure to meet strict deadlines.</p>
+            <p className="text-gray-600 text-sm mb-4">Berpengalaman membuat video dokumentasi menggunakan DaVinci Resolve (setelah awalnya menggunakan Cap Cut). Fokus pada smooth transition, cut, music, dan pengambilan scene, serta mampu bekerja under pressure untuk memenuhi deadline.</p>
             <div className="flex gap-3">
               <div className="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center">
                 <Image src="/tools/capcut.svg" alt="Capcut" width={34} height={34} />
@@ -178,7 +178,7 @@ export default function HomePage() {
               <Image src="/card/lead.png" alt="Leadership & Admin Experience" fill className="object-cover" />
             </div>
             <h3 className="text-xl font-semibold mb-2">Leadership & Admin Experience</h3>
-            <p className="text-gray-600 text-sm mb-4">Served as Deputy Head of the Events Division, coordinating both the planning and execution of events. Additionally managed administrative duties, including inventory management and meticulous data recording.</p>
+            <p className="text-gray-600 text-sm mb-4">Menjabat sebagai Wakil Divisi Acara yang mengoordinasikan perencanaan dan pelaksanaan event. Juga berpengalaman sebagai Admin untuk manajemen inventory dan pencatatan data yang detail.</p>
             <div className="flex gap-3">
               <div className="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center">
                 <Image src="/tools/excel.svg" alt="Excel" width={34} height={34} />
@@ -195,7 +195,7 @@ export default function HomePage() {
               <Image src="/card/intern-expo.jpg" alt="International Exposure" fill className="object-cover" />
             </div>
             <h3 className="text-xl font-semibold mb-2">International Exposure</h3>
-            <p className="text-gray-600 text-sm mb-4">Selected as a delegate for a Cultural Exchange Program in the Philippines and represented the university at the Closing Ceremony in collaboration with ISPSC University.</p>
+            <p className="text-gray-600 text-sm mb-4">Terpilih sebagai delegasi untuk Program Pertukaran Budaya di Filipina dan mewakili universitas pada Upacara Penutupan bekerja sama dengan Universitas ISPSC.</p>
           </div>
         </div>
         
